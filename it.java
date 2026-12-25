@@ -1,0 +1,19 @@
+class MyThread extends Thread {
+
+    public void run() {
+        System.out.println("Thread is running");
+    }
+}
+
+class it  {
+    public static void main(String[] args) {
+
+        MyThread t = new MyThread();
+
+        System.out.println(t.getState());
+
+        t.start();
+
+        System.out.println(t.getState());
+    }
+}
